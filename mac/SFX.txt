@@ -1,0 +1,10 @@
+Velocity 0.7.4 — keyboard source credits
+grcekh on Freesound, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Topre and panel stops — Keyboard Typing 3 (HHKB, Topre)
+https://freesound.org/people/grcekh/sounds/546043/
+Thock — Keyboard Typing 10 (WhiteFox, Mechanical)
+https://freesound.org/people/grcekh/sounds/546167/
+Violet — Keyboard Typing 5 (WhiteFox, Mechanical)
+https://freesound.org/people/grcekh/sounds/546046/
+Edited into individual hits, filtered, speed adjusted and leveled. These
+are stylized sound profiles. All audio is bundled locally in the UI.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Features — Velocity</title>
+<meta name="description" content="Tour Velocity Mods, workspace and privacy tools, sleeping tabs and Lite mode for lower-end computers.">
+<meta name="theme-color" content="#071128">
+<link rel="icon" href="assets/v.svg">
+<link rel="preload" as="image" href="assets/green.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></symbol>
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.8 1.1c0 2.7-2 5.1-4.7 5.1.1-2.6 2.1-4.9 4.7-5.1ZM20.8 8.7c-3.5 2.2-3.1 7.1.7 8.5-1.1 2.8-3.1 5.9-5.2 5.8-1.6-.1-2.4-1-4.2-1s-2.6 1-4 1c-2.2 0-5.7-5.3-5.7-10 0-4.3 3.1-6.8 6-6.8 1.6 0 2.8 1 4 1 1.1 0 2.7-1.1 4.4-1.1 1.9 0 3.1.9 4 2.6Z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="m5 3 3 5m11-5-3 5"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM7 12a1.2 1.2 0 1 0 .01 0ZM17 12a1.2 1.2 0 1 0 .01 0Z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="1" width="12" height="22" rx="3"/><path d="M10 4h4m-3 16h2"/></symbol>
+</svg>
+<div class="banner green" id="top"><header><a href="index.html" class="brand"><img src="assets/v.svg" alt="">Velocity</a>
+<nav><a aria-current="page" href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="mission.html">Mission</a></nav>
+<a class="get" href="downloads.html">Get Velocity <svg><use href="#arrow"/></svg></a></header>
+</div><main><section class="wrap intro"><small>Feature guide &nbsp; / &nbsp; 0.7.5</small><h1 class="pageTitle">Room for every tab.</h1><p>Start with the Windows browser below. Jump to <a href="#lite">low-end PC settings</a> or see <a href="#mobile">what’s on mobile and Mac</a>.</p></section><section class="wrap tour" id="tour">
+<div><small>Inside Velocity &nbsp; / &nbsp; Windows</small><h2>Make it yours.</h2>
+<div class="options">
+<button aria-pressed="true" data-view="home"><b>01</b> New tab</button><p>Keep your usual sites one click away. Pin tabs, group them by project or open a shortcut beside the page you’re reading.</p>
+<button aria-pressed="false" data-view="mods"><b>02</b> Velocity Mods</button><p>Switch the wallpaper, accent and keyboard sounds together. Import a keyboard ZIP for a different sound on Space, Enter and Backspace.</p>
+<button aria-pressed="false" data-view="performance"><b>03</b> Performance</button><p>Check CPU and memory use, choose Lite mode or put idle tabs to sleep when you need room for a game.</p>
+</div></div>
+<div class="screen"><img width="1813" height="1076" src="assets/home.webp" alt="Velocity new tab with pinned shortcuts" loading="lazy"></div>
+</section>
+
+<section class="wrap copy" id="lite"><small>Performance &nbsp; / &nbsp; Windows</small><h2>On an older PC?</h2>
+<p>Start with <strong>Lite</strong>. It limits wallpaper rendering to one pixel per CSS pixel, pauses interface transitions and asks idle tabs to sleep after a minute. Choose <strong>Solid midnight</strong> to skip wallpaper drawing altogether.</p>
+<table><caption>When an eligible background tab can sleep</caption><thead><tr><th>Mode</th><th>Idle time</th></tr></thead><tbody>
+<tr><td>Gaming</td><td>15 seconds</td></tr><tr><td>Lite</td><td>1 minute</td></tr><tr><td>Balanced</td><td>5 minutes</td></tr><tr><td>Premium</td><td>30 minutes</td></tr></tbody></table>
+<p>Pick your own timer, turn automatic sleep off, or use the moon button to sleep a tab now. Select it to wake it. Mark a tab <strong>Keep awake</strong> before a long upload. Visible split tabs and pages loading, downloading or playing audio stay awake automatically.</p>
+<p>Open the gauge to see CPU and memory use, toggle the toolbar meter or export up to 30 samples to CSV. These modes change how the browser works. They don’t impose hard limits or guarantee a particular frame rate. WebView2 can decline sleep requests.</p></section>
+<section class="wrap guide"><small>Windows &nbsp; / &nbsp; Browser tools</small><h2>Beyond the new tab.</h2><details><summary>Tabs and workspaces</summary><p>Right-click to pin a tab or add it to a colored group. Collapse groups by name, move tabs between workspaces and create a workspace for each project. Regular workspaces share sign-ins. Optional session recovery remembers regular tabs, pins and groups when history is enabled.</p></details><details><summary>Side apps and split view</summary><p>Pin up to six web apps. Open Discord or YouTube on the left without adding a top tab. For two regular pages, use Ctrl+Shift+S, pick a second tab and choose a 36%, 50% or 64% split. Swap sides, mute or reload the second page.</p></details><details><summary>Media controls</summary><p>The music note brings together tabs that have played audio and the side panel. Mute a noisy page or play and pause supported players. Protected streams and custom players may limit playback.</p></details><details><summary>Wallpapers and motion</summary><p>Choose Glacier, Afterglow or Aurora, or use Stealth for a quiet setup. Mix colors and wallpaper, save three local images, adjust dimming and choose Off, Quick or Smooth motion. Velocity respects reduced motion settings.</p></details><details><summary>Keyboard packs and sound</summary><p>Preview Topre, Thock and Violet or import a short clip. For overlapping keystrokes, import a keyboard ZIP with a keyboard_sounds manifest. Rotating samples and separate Space, Enter and Backspace sounds are supported. Control volume, panel effects and typing separately. Website sounds are opt-in and skip private tabs and password inputs.</p></details><details><summary>Everyday browsing</summary><p>Change search engines, add home shortcuts, bookmark pages and browse history. Ctrl+L focuses the address bar, Ctrl+D toggles a bookmark, Ctrl+H opens history and Ctrl+J opens downloads. Change workspace, split, media and other bindings in Settings.</p></details><details><summary>Privacy and the shield</summary><p>See blocked requests, toggle ad and tracker domain filters, pause filtering on a site and copy links without common tracking parameters. Turn off saved visits or open a private tab with a separate profile. Filtering has gaps and private browsing does not make you anonymous.</p></details><details><summary>Extensions and development</summary><p>Load a trusted unpacked extension on a regular page. Compatibility varies. Open WebView2 developer tools to inspect a site. The Windows package includes launchers for software rendering and starting without extensions.</p></details></section><section class="wrap copy" id="mobile"><small>Android, iOS &amp; macOS</small><h2>On smaller screens.</h2><p>Pin and group tabs, bookmark pages, switch search engines, customize the new tab and import keyboard packs. Side apps sit on the left on wide screens and cover the page on phones. Typing effects play in Velocity’s own fields.</p><p>Bookmarks and preferences persist locally. Mobile tabs and groups last for the current session. The tablet interface also powers the experimental Mac port. Desktop filters, private tabs, extensions, performance modes, session recovery and cross-device sync aren’t included in that interface.</p><a class="primary" href="downloads.html">See downloads →</a></section></main><footer class="wrap"><a class="brand" href="index.html"><img src="assets/v.svg" alt="">Velocity</a><a href="mission.html#support">Support Velocity</a><a href="#top">Back to top ↑</a></footer></body></html>

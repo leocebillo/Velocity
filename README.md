@@ -1,23 +1,21 @@
-# Velocity browser downloads
+# Velocity
 
-Open site/index.html locally to preview the website. All assets are bundled. No npm, tokens, tracking, external fonts or third-party analytics are required.
+Velocity is a customizable browser for people who like to keep a lot open, even when their computer has little memory to spare. It started with a simple question. Could the same browser feel at home on an older laptop and a gaming setup?
 
-## Publish with automatic Mac builds
+![Velocity’s Blue hour wallpaper and new tab page](site/assets/home.webp)
 
-1. Create a GitHub repository on the main branch. Upload the contents of this extracted package at the repository root. Keep site/ and mac/ intact alongside publish.py, README.md and .github/workflows/velocity.yml. GitHub Desktop or git will include the hidden .github directory.
-2. If using GitHub's web uploader, check that the workflow appears in the repository. If it was skipped, use Add file → Create new file, enter .github/workflows/velocity.yml and paste the contents of the packaged velocity.yml. Commit to main.
-3. In Settings → Pages choose GitHub Actions as the source. Under Actions → Velocity downloads select Run workflow on main. Open the deployment URL shown by the publish job. Future pushes to main trigger another build.
-4. Verify the download buttons on the deployed site. A successful Mac build gives visitors a universal ZIP. If compilation fails, the site still offers the explicitly labelled Mac source kit and the other downloads. Inspect the Mac build step in Actions before announcing Mac availability.
+## A browser you can tune
 
-The Mac alpha is a new WebKit port of the tablet interface for macOS 13+. It has not been tested on a Mac. The build creates a local ad hoc signature only. It is not Developer ID signed or notarized. macOS may block it. For a wider public release, test on both architectures and arrange Apple signing and notarization.
+On Windows, you can group your tabs by project, keep a video beside your work and open Discord from the left without adding another tab. The performance panel shows CPU and memory use and lets you decide when background pages should sleep. Lite mode reduces the work of drawing the new tab page.
 
-## Static hosting without a workflow
+Velocity Mods brings together wallpapers, colors, motion and sound. Version 0.7.5 adds keyboard packs. A pack can rotate between several recordings and give Space, Enter and Backspace their own sound.
 
-Upload just the contents of site/ with index.html at the repository root. In Settings → Pages choose Deploy from a branch, main, / (root). This serves the Windows ZIP, Android APK and Mac source kit. The Mac app requires the workflow or a local Mac build. All paths work under a GitHub Pages project subdirectory.
+## The website
 
-## Release checklist
+The home page uses the same landscapes as Velocity. Switch between Blue hour, Afterglow and Aurora, explore the [feature guide](site/features.html), compare [platform downloads](site/downloads.html) or read about [the mission](site/mission.html). The site uses static HTML, CSS and JavaScript. Its artwork and downloads live in this repository.
 
-- Windows and Android are the original 0.7.5 alpha packages. The Windows archive includes project source and tests. Review the included files before making the repo public. Keep the Android signing key private and use the same key for updates.
-- For a new version update the version, links and sizes in site/index.html, publish.py, the workflow and mac/ build files together. Replace the downloads, rebuild the Mac source ZIP from mac/ and run python3 publish.py to refresh checksums. Only run the Mac link replacement in a staging copy.
-- For iOS replace the Coming later text in site/index.html with the real TestFlight or App Store link when available. Update the FAQ and the platform selector in site/site.js.
-- The Windows interface previews were captured from the bundled HTML with simulated host messages. The wallpapers come from the browser itself.
+## Where the project stands
+
+Velocity is in alpha. Windows has the most complete feature set. Android has a test APK. The experimental Mac port uses the tablet interface and WebKit. Its universal app download depends on a successful macOS build. The iPhone and iPad project is available as source while public distribution is still ahead.
+
+The goal is to make the browser fit the hardware people already own. Feedback from older machines, especially which pages were open and which mode was selected, helps shape what comes next.

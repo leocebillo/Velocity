@@ -84,3 +84,45 @@ article p,.wrap p{font-size:15px}summary{font-size:18px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 h1 span{margin-left:.075em}
+.banner{background:linear-gradient(transparent,#060e1b),url(assets/blue.webp) center 21%/cover;height:220px;margin-bottom:-110px}
+.banner.green{background-image:linear-gradient(transparent,#060e1b),url(assets/green.webp)}
+.banner.dusk{background-image:linear-gradient(transparent,#060e1b),url(assets/dusk.webp)}
+.banner+main{position:relative}
+nav [aria-current]{color:var(--a);opacity:1;text-decoration:underline;text-underline-offset:7px}
+.wrap.intro{padding-bottom:46px;border:0}
+.intro+.tour{padding-top:0}
+.intro a,.continue a,.help,footer a:nth-child(2){color:var(--a)}
+.continue{display:flex;justify-content:space-between;padding:38px 0;font-weight:bold;gap:24px}
+.continue a:hover,.intro a:hover,.help:hover,footer a:hover{text-decoration:underline}
+.copy p{font-size:18px;max-width:720px;margin:20px 0;line-height:1.7}
+.copy h3{margin-top:48px;font-size:30px}
+.copy .primary{margin-left:0}
+.copy strong{color:white}
+table{border-collapse:collapse;width:min(100%,720px);margin:38px 0}
+caption,th,td{text-align:left;padding:14px 0}
+caption{font-size:21px;font-weight:bold;letter-spacing:-.5px}
+th{font:14px monospace;color:var(--a)}
+td,th{border-bottom:1px solid var(--line)}
+th:last-child,td:last-child{text-align:right}
+.story{background:linear-gradient(to bottom,#060e1b 0%,transparent 35%,#060e1b 98%),linear-gradient(to right,#060e1b 20%,transparent),url(assets/dusk.webp) right center/cover}
+.story p{color:#e1ebfb;text-shadow:0 1px 5px #050b17}
+#donationNote{font-size:15px}
+.wrap#downloads>p{margin-bottom:34px}
+@media(max-width:680px){
+ header{height:110px;flex-wrap:wrap;align-content:center;row-gap:13px}
+ nav{display:flex;order:3;width:100%;justify-content:space-between;font-size:14px}
+ .headline{margin-bottom:0}
+ .banner+main .wrap:first-child{padding-top:44px}
+ footer.wrap{flex-wrap:wrap;gap:20px;font-size:14px}
+ footer .brand{width:100%}
+ .copy p{font-size:16px}
+ .story{background:none}
+ .continue{font-size:15px}
+ .copy h2{font-size:clamp(33px,8.8vw,45px)}
+ .wrap.intro h2{font-size:38px}
+}
+.banner.dusk{height:110px;margin:0;background:transparent}
+body:has(.banner.dusk){background:linear-gradient(180deg,#060e1b33,#060e1b 100%),linear-gradient(90deg,#060e1bd9,transparent),url(assets/dusk.webp),#060e1b;background-repeat:no-repeat;background-position:top center;background-size:100% 940px}
+.story{background:none}
+@media(max-width:680px){body:has(.banner.dusk){background-size:auto 800px}}
+h1.pageTitle{transform:none;text-transform:none;font-weight:700;letter-spacing:-.065em;text-shadow:none;-webkit-text-stroke:0;line-height:1.02;font-size:clamp(34px,5.4vw,82px);margin:14px 0 25px}

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Velocity — Download the browser</title>
-<meta name="description" content="Explore Velocity’s wallpapers, keyboard sounds and tab controls. Download the latest alpha for Windows, Android and Mac.">
+<title>Download the browser — Velocity</title>
+<meta name="description" content="Explore Velocity’s wallpapers, keyboard sounds and shortcuts. Get the latest browser builds.">
 <meta name="theme-color" content="#071128">
 <link rel="icon" href="assets/v.svg">
 <link rel="preload" as="image" href="assets/blue.webp">
 <link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
+<script defer src="config.js"></script><script defer src="site.js"></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
@@ -23,15 +23,15 @@
 <main>
 <section class="hero" id="top">
 <div class="sky"><img src="assets/blue.webp" alt="" fetchpriority="high"><img src="assets/dusk.webp" alt=""><img src="assets/green.webp" alt=""></div>
-<header><a href="#top" class="brand"><img src="assets/v.svg" alt="">Velocity</a>
-<nav><a href="#tour">Features</a><a href="#downloads">Downloads</a><a href="#faq">FAQ</a></nav>
-<a class="get" href="#downloads">Get Velocity <svg><use href="#arrow"/></svg></a></header>
+<header><a aria-current="page" href="index.html" class="brand"><img src="assets/v.svg" alt="">Velocity</a>
+<nav><a href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="mission.html">Mission</a></nav>
+<a class="get" href="downloads.html">Get Velocity <svg><use href="#arrow"/></svg></a></header>
 <div class="headline">
-<a class="version" href="#downloads">Browser &nbsp; / &nbsp; 0.7.5 Alpha</a>
+<a class="version" href="downloads.html">Browser &nbsp; / &nbsp; 0.7.5 Alpha</a>
 <h1>Velocit<span>y</span></h1>
 <p>A browser with your own look, sound and shortcuts.</p>
-<a class="primary" id="primary" href="#downloads"><svg><use href="#arrow"/></svg><span>Download Velocity</span></a>
-<a class="other" href="#downloads">All platforms</a>
+<a class="primary" id="primary" href="downloads.html"><svg><use href="#arrow"/></svg><span>Download Velocity</span></a>
+<a class="other" href="downloads.html">All platforms</a>
 </div>
 <div class="edge">
 <div class="switch"><button aria-label="Previous wallpaper"><svg style="transform:rotate(180deg)"><use href="#next"/></svg></button><button aria-label="Next wallpaper"><svg><use href="#next"/></svg></button><div aria-live="polite"><small>Wallpaper 01 / 03</small><strong>Blue hour</strong></div></div>
@@ -47,22 +47,4 @@
 </div></div>
 <div class="screen"><img width="1813" height="1076" src="assets/home.webp" alt="Velocity new tab with pinned shortcuts" loading="lazy"></div>
 </section>
-<section class="wrap" id="downloads">
-<small>Version 0.7.5 &nbsp; / &nbsp; Alpha</small>
-<h2>Get Velocity.</h2>
-<p>These are early builds. Use them for testing and keep sensitive accounts in your usual browser.</p>
-<article><svg><use href="#windows"/></svg><div><h3>Windows</h3><p>Windows 11 · x64 · Portable ZIP · 2.11 MB</p></div><a download id="win" href="downloads/Velocity_v0.7.5_Windows_x64.zip">Download ZIP <svg><use href="#arrow"/></svg></a></article>
-<article><svg><use href="#apple"/></svg><div><h3>macOS</h3><p>macOS 13+ · Source kit · Requires Xcode Command Line Tools</p></div><a download id="mac" href="downloads/Velocity_v0.7.5_Mac_Source.zip">Mac source <svg><use href="#arrow"/></svg></a></article>
-<article><svg><use href="#android"/></svg><div><h3>Android</h3><p>Android 8+ · Phones and tablets · 121 KB</p></div><a download id="androidLink" href="downloads/Velocity_v0.7.5_Android.apk">Download APK <svg><use href="#arrow"/></svg></a></article>
-<article><svg><use href="#phone"/></svg><div><h3>iOS &amp; iPadOS</h3><p>iPhone and iPad</p></div><span>Coming later</span></article>
-<a class="hash" href="downloads/SHA256SUMS.txt">View SHA-256 checksums ↗</a>
-</section>
-<section id="faq" class="wrap"><h2>Install help.</h2>
-<details><summary>How do I run Velocity on Windows?</summary><p>Close any previous version. Extract the whole ZIP into a new folder and open Velocity.exe inside the Velocity folder. Keep the files together. If the window stays blank, try the included Velocity Software Mode.cmd. You’ll need Microsoft’s <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 Runtime</a>.</p></details>
-<details><summary>What’s included on Mac?</summary><p>The Mac download contains source code. Extract it and run <code>bash Build.command</code> in the mac folder using Terminal. Open the resulting ZIP to get Velocity.app. The Mac alpha uses the tablet layout and WebKit. It is locally signed and has no Apple notarization. macOS may block it.</p></details>
-<details><summary>How do I install the Android APK?</summary><p>Open the downloaded APK from Files. Android may ask whether to allow installs from that source. Only proceed if you trust the download. You can revoke that permission after installing. If Android reports a signature conflict, keep your existing installation to avoid losing data.</p></details>
-<details><summary>Can I use the same mods everywhere?</summary><p>Keyboard ZIPs work in Velocity’s own fields on Windows and Android. Windows also offers optional typing sounds on supported websites. Import the original ZIP in Velocity Mods under Keyboard pack. Settings stay on each device.</p></details>
-<details><summary>When can I get the iPhone version?</summary><p>There’s no public iOS build or release date yet. The download link will appear here when it’s available.</p></details>
-</section></main>
-<footer class="wrap"><a class="brand" href="#top"><img src="assets/v.svg" alt="">Velocity</a><a href="#top">Back to top ↑</a></footer>
-</body></html>
+<aside class="wrap continue"><a href="features.html">Explore all features →</a><a href="mission.html">Why Velocity exists →</a></aside></main><footer class="wrap"><a class="brand" href="index.html"><img src="assets/v.svg" alt="">Velocity</a><a href="mission.html#support">Support Velocity</a><a href="#top">Back to top ↑</a></footer></body></html>

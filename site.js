@@ -1,16 +1,31 @@
 const $=s=>document.querySelector(s)
 const ua=navigator.userAgent
 const mac=/Macintosh/.test(ua)&&navigator.maxTouchPoints<2
-const target=/Android/.test(ua)?'#androidLink':/Windows/.test(ua)?'#win':mac&&$('#mac').href.endsWith('macOS.zip')?'#mac':null
-if(target){
- const cta=$('#primary')
- cta.href=$(target).href
- cta.download=''
- $('#primary span').textContent='Download for '+$(target).closest('article').querySelector('h3').textContent
- $('#primary use').setAttribute('href',$(target).closest('article').querySelector('use').getAttribute('href'))
-}else{
- $('.other').href='#tour'
- $('.other').textContent='See features'
+const cta=$('#primary')
+if(cta){
+ const platform=/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows':mac&&document.querySelector('meta[name=mac-build]')?'Mac':null
+ if(platform){
+  cta.href='downloads/Velocity_v0.7.5_'+{Windows:'Windows_x64.zip',Android:'Android.apk',Mac:'macOS.zip'}[platform]
+  cta.download=''
+  $('#primary span').textContent='Download for '+platform
+  $('#primary use').setAttribute('href','#'+(platform==='Mac'?'apple':platform.toLowerCase()))
+ }else{
+  $('.other').href='features.html'
+  $('.other').textContent='See features'
+ }
+}
+if($('#donate')){
+ const config=window.velocityConfig||{}
+ const host=location.hostname.match(/^([\w-]+)\.github\.io$/i)
+ const project=location.pathname.split('/').filter(Boolean)[0]
+ const repo=host?host[1]+'/'+(project&&!project.includes('.')?project:location.hostname):config.repository
+ $('#donate').href='https://github.com/'+repo+'/issues/new?title=How%20can%20I%20support%20Velocity%3F'
+ if(/^https:\/\/[^\s]+$/i.test(config.donationURL)){
+  const url=new URL(config.donationURL)
+  $('#donate').href=url.href
+  $('#donate').textContent='Donate to Velocity ↗'
+  $('#donationNote').textContent='Your contribution is optional. Payments are handled by '+url.hostname+'.'
+ }
 }
 let scene=0
 const names=['Blue hour','Afterglow','Aurora']

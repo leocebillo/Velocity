@@ -126,3 +126,10 @@ body:has(.banner.dusk){background:linear-gradient(180deg,#060e1b33,#060e1b 100%)
 .story{background:none}
 @media(max-width:680px){body:has(.banner.dusk){background-size:auto 800px}}
 h1.pageTitle{transform:none;text-transform:none;font-weight:700;letter-spacing:-.065em;text-shadow:none;-webkit-text-stroke:0;line-height:1.02;font-size:clamp(34px,5.4vw,82px);margin:14px 0 25px}
+.macLinks{margin-left:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.macLinks a,.macLinks span{white-space:nowrap;margin:0;font-size:14px}
+#macApp{background:var(--a);color:#071225;border-color:transparent}
+#macApp:hover{background:white}
+#pending{padding:12px 0;color:#a8b8cb}
+@media(max-width:1040px){#macOptions{display:grid;grid-template-columns:36px 1fr}.macLinks{grid-column:2;margin:0}}
+@media(max-width:520px){.macLinks{align-items:flex-start;flex-direction:column;gap:4px}}

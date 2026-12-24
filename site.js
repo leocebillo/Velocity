@@ -10,6 +10,7 @@ if(cta){
   $('#primary span').textContent='Download for '+platform
   $('#primary use').setAttribute('href','#'+(platform==='Mac'?'apple':platform.toLowerCase()))
  }else{
+  if(mac){cta.href='downloads.html#macOptions';$('#primary span').textContent='Mac downloads'}
   $('.other').href='features.html'
   $('.other').textContent='See features'
  }
@@ -43,3 +44,14 @@ buttons.forEach(btn=>btn.onclick=()=>{
  img.src='assets/'+btn.dataset.view+'.webp'
  img.alt='Velocity on Windows — '+btn.textContent.slice(2).trim()
 })
+
+// A manually uploaded app can also be served without the Pages workflow.
+if($('#pending') && /^https?:$/.test(location.protocol)){
+ const file='downloads/Velocity_v0.7.5_macOS.zip'
+ fetch(file,{method:'HEAD',cache:'no-store'}).then(r=>{
+  if(r.status!==200||r.redirected||!/(zip|octet-stream)/i.test(r.headers.get('content-type')||''))return
+  const a=document.createElement('a')
+  a.id='macApp';a.href=file;a.download='';a.textContent='Download app ZIP ↓'
+  $('#pending').replaceWith(a)
+ }).catch(()=>{})
+}

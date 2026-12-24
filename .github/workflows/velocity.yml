@@ -1,0 +1,43 @@
+name: Velocity downloads
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build universal macOS alpha
+        run: |
+          bash mac/Build.command
+          unzip -t mac/Velocity_v0.7.5_macOS.zip
+          mv mac/Velocity_v0.7.5_macOS.zip downloads/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Velocity-Mac
+          path: downloads/Velocity_v0.7.5_macOS.zip
+      - name: Prepare verified downloads
+        run: |
+          python3 publish.py
+          mkdir site
+          cp -R *.html *.js *.css assets downloads site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
